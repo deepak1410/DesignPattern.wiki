@@ -1,7 +1,6 @@
 COMIST CVS
 
 C: Command
-
 O: Observer
 
 M: Memento
