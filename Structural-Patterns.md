@@ -1,4 +1,4 @@
-ABCDF2P
+ABCD PF2
 
 A: Adapter
 
@@ -8,8 +8,8 @@ C: Chain Of Responsibility
 
 D: Decorator
 
+P: Proxy
+
 F: Filter
 
 F: Flyweight
-
-P: Proxy
