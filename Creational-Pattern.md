@@ -24,4 +24,7 @@ It contains an abstract builder class which contains some abstract methods which
 
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Builder%20Design%20Pattern.JPG)
 
+### 5. Prototype Design Pattern
+This design pattern is helpful when creating an object is a costly operation. It allows to create object using clone method from an existing object.  
 
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Protoype-design-pattern.jpg)
