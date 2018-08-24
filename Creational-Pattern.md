@@ -19,4 +19,9 @@ It is one level higher than the factory pattern. This is used when the instances
 
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/abstractfactory_pattern_uml_diagram.jpg)
 
+### 4. Builder Design Pattern
+It contains an abstract builder class which contains some abstract methods which are implemented by different concrete builder classes to construct an Object 
+
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Builder%20Design%20Pattern.JPG)
+
 
