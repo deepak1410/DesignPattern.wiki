@@ -7,5 +7,15 @@
 * P: Prototype
 * O: Object Pooling
 
-### 1. Singleton
+### 1. Singleton Pattern
 A class is a designed in such a way that only one object of the class will exists per JVM.
+
+### 2. Factory Pattern
+It hides the object creation logic from the client which wants to use an Object.
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/factory_pattern_uml_diagram.jpg)
+
+### 3. Abstract factory Pattern
+It is one level higher than the factory pattern. This is used when the instances are categorized into different categories.
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/abstractfactory_pattern_uml_diagram.jpg)
+
+
