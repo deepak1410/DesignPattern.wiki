@@ -1,3 +1,3 @@
-Welcome to the DesignPattern wiki!
+List of All the Design Patterns
 
-![url](https://photos.google.com/photo/AF1QipM83vUS_Q9WixdZpDBbjhA0fPj2rROSdT7S29l5)
+![Design Patterns](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/IMG_20180823_091911.jpg)
