@@ -34,7 +34,9 @@ This design pattern is helpful when creating an object is a costly operation. It
 This design pattern is used when creation of new object is costly operation and having a limit on the number of objects is important for the application performance. 
 
 Class Diagram:
+
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Object_pool.jpg)  
 
 Sequence Diagram:
+
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/object.pool_.borrow.sequence.diagram1.png)
