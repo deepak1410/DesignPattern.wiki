@@ -29,7 +29,14 @@
 
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Composite%20pattern%20class%20diagram.JPG)
 
-D: Decorator Design Pattern
+### D: Decorator Design Pattern
+
+* Decorator pattern allows to add new functionalities to an existing object without altering it's structure and this pattern acts as a wrapper to the existing class.
+*  This pattern dynamically changes the functionality of an object at runtime without impacting the existing functionality of the object. In short this pattern adds additional functionalities to the object by wrapping it.
+* While using Inheritance new functionalities can be added to an object but this works statically, decorator is useful to add new functionalities to an object dynamically.
+
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Decorator%20class%20diagram.JPG)  
+
 
 P: Proxy Design pattern
 
