@@ -1,6 +1,6 @@
 **ABCD PF2**
 
-### A: Adapter
+### A: Adapter Design Pattern
 **Class Diagram**
 
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Adapter.jpg)
@@ -10,14 +10,14 @@
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Adapter-Design%20pattern%20key%20pints.JPG)
 
 
-B: Bridge
+B: Bridge Design pattern
 
-C: Chain Of Responsibility 
+C: Chain Of Responsibility Design Pattern
 
-D: Decorator
+D: Decorator Design Pattern
 
-P: Proxy
+P: Proxy Design pattern
 
-F: Filter
+F: Filter Design Pattern
 
-F: Flyweight
+F: Flyweight Design Pattern
