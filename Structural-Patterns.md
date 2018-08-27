@@ -44,6 +44,16 @@
 
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/proxy%20pattern%20class%20diagram.JPG)
 
-F: Filter Design Pattern
+### F: Filter Design Pattern
+
+* Using Filter or Criteria pattern we can filter a set of objects, using different criteria, changing them in a decoupled way in a logical operations. This pattern is used in specific scenarios where the extract of one or more entities depends on business needs.
+
+* Filter Pattern - Use case
+
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Filter%20Design%20Pattern%20-%20Business%20Use%20case.JPG)
+
+* Filter pattern - Class Diagram 
+
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Filter%20Design%20Pattern%20-%20Class%20Diagram.JPG)
 
 F: Flyweight Design Pattern
