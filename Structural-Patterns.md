@@ -36,9 +36,13 @@
 * While using Inheritance new functionalities can be added to an object but this works statically, decorator is useful to add new functionalities to an object dynamically.
 
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Decorator%20class%20diagram.JPG)  
+### P: Proxy Design pattern
 
+* Proxy provides a surrogate or placeholder for another object to control access to it.
 
-P: Proxy Design pattern
+**Class Diagram**
+
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/proxy%20pattern%20class%20diagram.JPG)
 
 F: Filter Design Pattern
 
