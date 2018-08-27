@@ -56,4 +56,15 @@
 
 ![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Filter%20Design%20Pattern%20-%20Class%20Diagram.JPG)
 
-F: Flyweight Design Pattern
+### F: Flyweight Design Pattern
+
+Flyweight pattern is used when there is a need to create a large number of objects of almost similar nature. The large number of objects consume a large amount of memory and the flyweight design pattern provides a solution for reducing the load on memory by sharing objects.
+
+**Flyweight pattern - Class Diagram**
+
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Flyweight%20class%20diagram.JPG)
+
+**Flyweight pattern - Sequence Diagram**
+
+![](https://github.com/deepak1410/DesignPattern/blob/master/Design_Pattern/images/Structrual/Flyweight%20sequence%20diagram.JPG)
+
